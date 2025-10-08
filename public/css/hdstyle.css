@@ -1,0 +1,163 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #FFCF71; /* soft warm background */
+    color: #662222; /* dark text */
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #662222, #B6771D);
+    color: #fff;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 28px;
+    colour:black;
+    font-weight: 700;
+}
+
+header nav a {
+    color: black;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #FF9D00;
+}
+
+/* Main Content */
+main {
+    padding: 30px 20px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFF8E1;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+table th, table td {
+    padding: 12px 18px;
+    text-align: center;
+    border-bottom: 1px solid black;
+}
+
+table th {
+    background: linear-gradient(90deg, #FF9D00, #FFC71);
+    color: #fff;
+    font-weight: 600;
+}
+
+table tr:nth-child(even) {
+    background-color: #FFCF71;
+}
+
+table tr:hover {
+    background-color: #FFE7A1;
+}
+table th {
+    background: linear-gradient(90deg, #FF9D00, #B6771D); /* darker gradient for contrast */
+    color: #fff; /* keep white text */
+    font-weight: 600;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3); /* subtle shadow for readability */
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(90deg, #B6771D, #FF9D00);
+    color: black;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Links */
+a {
+    color: #B6771D;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #662222;
+    text-decoration: underline;
+}
+
+/* Form Inputs */
+input[type="text"], 
+input[type="number"], 
+input[type="date"] {
+    padding: 10px;
+    width: 100%;
+    max-width: 320px;
+    margin-bottom: 12px;
+    border: 2px solid #B6771D;
+    border-radius: 6px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus, 
+input[type="number"]:focus, 
+input[type="date"]:focus {
+    border-color: #FF9D00;
+    box-shadow: 0 0 5px #FFCF71;
+    outline: none;
+}
+
+/* Footer */
+footer {
+    background-color: #662222; /* dark background */
+    color: #FFCF71; /* brighter text for contrast */
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 30px;
+    border-top: 4px solid #FF9D00;
+    font-size: 14px;
+}
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    header nav {
+        margin-top: 10px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}

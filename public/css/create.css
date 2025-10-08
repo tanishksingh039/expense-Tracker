@@ -1,0 +1,62 @@
+/* Container for Add Expense Form */
+.add-expense-form {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 25px 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page Heading */
+.add-expense-form h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #007bff;
+}
+
+/* Form Inputs */
+.add-expense-form input[type="text"],
+.add-expense-form input[type="number"],
+.add-expense-form input[type="date"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.add-expense-form input[type="text"]:focus,
+.add-expense-form input[type="number"]:focus,
+.add-expense-form input[type="date"]:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Submit Button */
+.add-expense-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745; /* Green Save Button */
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.add-expense-form button:hover {
+    background-color: #218838;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .add-expense-form {
+        padding: 20px;
+        margin: 30px 15px;
+    }
+}
